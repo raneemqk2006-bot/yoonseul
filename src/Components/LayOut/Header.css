@@ -1,0 +1,85 @@
+
+.site-header {
+    width: 100%;
+    background: #F4F0E8;
+    padding: 22px 6%;
+    box-sizing: border-box;
+}
+
+.main-nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.logo-brand {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 43px;
+    font-weight: 500;
+    letter-spacing: 4px;
+    color: #3F4135;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    list-style: none;
+    margin: 0;
+    padding: 9px 24px;
+    border: 1px solid rgba(115, 120, 93, 0.5);
+    border-radius: 40px;
+    background: rgba(255, 255, 255, 0.25);
+    backdrop-filter: blur(7px);
+    -webkit-backdrop-filter: blur(7px);
+}
+
+.nav-links li {
+    color: #514F43;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 12px;
+    letter-spacing: 0.8px;
+    cursor: pointer;
+    transition: color 0.25s ease;
+}
+
+.nav-links li:hover {
+    color: #A67565;
+}
+
+.nav-links .logout-item {
+    display: flex;
+    align-items: center;
+}
+
+.nav-links .MuiIconButton-root {
+    color: #514F43;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 12px;
+    padding: 0;
+}
+
+@media (max-width: 650px) {
+    .site-header {
+        padding: 18px 4%;
+    }
+
+    .main-nav {
+        flex-direction: column;
+        gap: 17px;
+    }
+
+    .logo-brand {
+        font-size: 36px;
+    }
+
+    .nav-links {
+        gap: 20px;
+        padding: 9px 18px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}

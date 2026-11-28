@@ -1,0 +1,150 @@
+.contact-page {
+  background: #faf8f5;
+  min-height: 100vh;
+  padding: 75px 20px 55px;
+  box-sizing: border-box;
+}
+
+.contact-heading {
+  text-align: center;
+  max-width: 700px;
+  margin: 0 auto 45px;
+}
+
+.contact-eyebrow {
+  color: #a17b6d !important;
+  font-size: 12px !important;
+  letter-spacing: 3px;
+  margin-bottom: 18px !important;
+}
+
+.contact-title {
+  color: #5b4545;
+  font-family: Georgia, serif !important;
+  font-size: 48px !important;
+  font-weight: 400 !important;
+  margin-bottom: 18px !important;
+}
+
+.contact-title span {
+  color: #b58c83;
+  font-style: italic;
+}
+
+.contact-description {
+  color: #887b74;
+  font-size: 16px !important;
+  line-height: 1.8 !important;
+}
+
+.contact-card {
+  padding: 45px 50px;
+  border: 1px solid #eaded9;
+  border-radius: 5px !important;
+  background: #fff !important;
+  box-shadow: 0 10px 35px rgba(91, 69, 69, 0.05) !important;
+}
+
+.contact-card-heading {
+  margin-bottom: 25px;
+}
+
+.contact-form-title {
+  color: #5b4545;
+  font-family: Georgia, serif !important;
+  font-size: 30px !important;
+  margin-bottom: 8px !important;
+}
+
+.contact-form-subtitle {
+  color: #998b84;
+  font-size: 14px !important;
+}
+
+.contact-divider {
+  border-color: #eee5e0 !important;
+  margin-bottom: 30px !important;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 23px;
+}
+
+.contact-form .MuiOutlinedInput-root {
+  border-radius: 5px;
+  background: #fdfcfb;
+}
+
+.contact-form .MuiOutlinedInput-notchedOutline {
+  border-color: #e8ddd7;
+}
+
+.contact-form .Mui-focused .MuiOutlinedInput-notchedOutline {
+  border-color: #b58c83 !important;
+}
+
+.contact-form .MuiInputLabel-root.Mui-focused {
+  color: #956d5d;
+}
+
+.contact-rating {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.contact-rating p {
+  color: #765454;
+  font-size: 14px;
+}
+
+.contact-rating .MuiRating-iconFilled {
+  color: #b58c83;
+}
+
+.contact-submit {
+  background: #8b6868 !important;
+  color: white !important;
+  padding: 13px !important;
+  font-size: 14px !important;
+  letter-spacing: 1px;
+  text-transform: none !important;
+  border-radius: 4px !important;
+  transition: 0.3s ease !important;
+}
+
+.contact-submit:hover {
+  background: #765454 !important;
+}
+
+.contact-bottom-note {
+  text-align: center;
+  color: #a17b6d;
+  font-size: 11px !important;
+  letter-spacing: 3px;
+  margin-top: 45px !important;
+}
+
+@media (max-width: 600px) {
+  .contact-page {
+    padding: 55px 15px 40px;
+  }
+
+  .contact-title {
+    font-size: 35px !important;
+  }
+
+  .contact-description {
+    font-size: 14px !important;
+  }
+
+  .contact-card {
+    padding: 28px 20px;
+  }
+
+  .contact-form-title {
+    font-size: 25px !important;
+  }
+}

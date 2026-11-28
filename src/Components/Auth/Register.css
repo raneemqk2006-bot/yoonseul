@@ -1,0 +1,250 @@
+/* PAGE */
+
+.register-page {
+  min-height: 75vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+  box-sizing: border-box;
+  background: #f4f0e8;
+  font-family: "DM Sans", sans-serif;
+}
+
+/* CARD */
+
+.register-card {
+  width: 100%;
+  max-width: 520px;
+  padding: 40px 20px;
+  box-sizing: border-box;
+  background: rgba(255, 255, 255, 0.25) !important;
+  backdrop-filter: blur(7px);
+  -webkit-backdrop-filter: blur(7px);
+  border: 1px solid rgba(115, 120, 93, 0.5);
+  border-radius: 2px !important;
+  color: #3f4135;
+
+}
+
+/* HEADING */
+
+.register-heading {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.register-heading > span {
+  font-size: 13px;
+  letter-spacing: 4px;
+  color: #73785d;
+}
+
+.register-heading h1 {
+  font-family: "Cormorant Garamond", serif;
+  font-size: 60px;
+  font-weight: 400;
+  color: #3f4135;
+  margin: 12px 0 5px;
+}
+
+.register-heading h1 em {
+  color: #73785d;
+}
+
+.register-heading p {
+  font-size: 15px;
+  color: #706d62;
+}
+
+/* DIVIDER */
+
+.register-divider {
+  border-color: rgba(115, 120, 93, 0.3) !important;
+  margin-bottom: 22px !important;
+}
+
+/* FORM */
+
+.register-form {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 16px;
+  width: 100%;
+}
+
+.register-form .MuiFormControl-root,
+.register-form .MuiTextField-root {
+  width: 100%;
+  max-width: none;
+  box-sizing: border-box;
+}
+
+.register-form .MuiOutlinedInput-root {
+  width: 100%;
+  font-family: "DM Sans", sans-serif;
+  font-size: 15px;
+  color: #3f4135;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 2px;
+}
+
+.register-form .MuiOutlinedInput-notchedOutline {
+  border-color: rgba(115, 120, 93, 0.4);
+}
+
+.register-form .MuiOutlinedInput-root:hover .MuiOutlinedInput-notchedOutline {
+  border-color: #73785d;
+}
+
+.register-form
+  .MuiOutlinedInput-root.Mui-focused
+  .MuiOutlinedInput-notchedOutline {
+  border-color: #73785d;
+  border-width: 1px;
+}
+
+.register-form .MuiInputLabel-root {
+  color: #706d62;
+  font-family: "DM Sans", sans-serif;
+  font-size: 15px;
+}
+
+.register-form .MuiInputLabel-root.Mui-focused {
+  color: #73785d;
+}
+
+/* CREATE ACCOUNT BUTTON */
+
+.register-form .register-submit {
+  appearance: none;
+  -webkit-appearance: none;
+  box-sizing: border-box;
+  display: block;
+  width: 100%;
+  min-height: 48px;
+  margin: 5px 0 0;
+  padding: 13px 20px;
+
+  border: 1px solid rgba(115, 120, 93, 0.5);
+  border-radius: 40px;
+
+  background: rgba(255, 255, 255, 0.25);
+  backdrop-filter: blur(7px);
+  -webkit-backdrop-filter: blur(7px);
+
+  color: #514f43;
+  font-family: "DM Sans", sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  letter-spacing: 1px;
+
+  cursor: pointer;
+  transition:
+    background 0.3s ease,
+    border-color 0.3s ease;
+}
+
+.register-form .register-submit:hover {
+  background: rgba(255, 255, 255, 0.45);
+  border-color: rgba(115, 120, 93, 0.8);
+}
+
+/* LOGIN SECTION */
+
+.register-login-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin-top: 20px;
+  flex-wrap: wrap;
+}
+
+.register-login-section span {
+  font-size: 14px;
+  color: #706d62;
+}
+
+.register-login-section .register-login-button {
+  appearance: none;
+  -webkit-appearance: none;
+  padding: 9px 17px;
+  border: 1px solid rgba(115, 120, 93, 0.5);
+  border-radius: 40px;
+  background: rgba(255, 255, 255, 0.25);
+  backdrop-filter: blur(7px);
+  -webkit-backdrop-filter: blur(7px);
+  color: #514f43;
+  font-family: "DM Sans", sans-serif;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.register-login-section .register-login-button:hover {
+  background: rgba(255, 255, 255, 0.45);
+  border-color: rgba(115, 120, 93, 0.8);
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 500px) {
+  .register-card {
+    padding: 30px 22px;
+  }
+
+  .register-heading h1 {
+    font-size: 45px;
+  }
+}
+.register-submit {
+    all: unset;
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+
+    padding: 16px 20px;
+    margin-top: 10px;
+
+    border: 1px solid rgba(115, 120, 93, 0.5);
+    border-radius: 40px;
+
+    background: rgba(255, 255, 255, 0.25);
+    backdrop-filter: blur(7px);
+    -webkit-backdrop-filter: blur(7px);
+
+    color: #514F43;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 15px;
+    letter-spacing: 1px;
+    text-align: center;
+
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.register-submit:hover {
+    background: #73785D;
+    color: #F4F0E8;
+    border-color: #73785D;
+}
+.register-form {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: stretch !important;
+    width: 100% !important;
+}
+
+.register-form .MuiFormControl-root {
+    display: flex !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    flex: none !important;
+}
+
+.register-form .MuiOutlinedInput-root {
+    width: 100% !important;
+    box-sizing: border-box;
+}
